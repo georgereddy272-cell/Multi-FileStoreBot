@@ -209,7 +209,7 @@ To transfer data to a new bot:
 
 | Command | Description |
 |---------|-------------|
-| `/start` | Welcome message / file retrieval via deep links |
+| `/🚀 start` | Welcome message / file retrieval via deep links |
 | `/genlink` | Generate a shareable link for a single post |
 | `/batch` | Generate a link for multiple consecutive posts |
 | `/custom_batch` | Generate links for non-consecutive posts |
