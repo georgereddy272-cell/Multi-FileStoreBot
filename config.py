@@ -31,7 +31,7 @@ DB_NAME = MONGO_DB_NAME # Alias for old bot.py
 CHANNEL_ID = -1006084989419
 
 # Central log channel for logging bot creations and generated links
-MAIN_LOG_CHANNEL = int(os.environ.get("MAIN_LOG_CHANNEL", ""))
+MAIN_LOG_CHANNEL = int(os.environ.get("MAIN_LOG_CHANNEL", "-1005651719687"))
 
 # Force-subscribe channel for the main bot (username without @)
 FSUB_CHANNEL = os.environ.get("FSUB_CHANNEL", "@Official_HDL") 
