@@ -10,9 +10,9 @@ from logging.handlers import RotatingFileHandler
 # =============================================================================
 
 # Telegram API credentials from https://my.telegram.org
-API_ID = int(os.environ.get("API_ID", ""))
+API_ID = int(os.environ.get("API_ID", "39281538"))
 APP_ID = API_ID # Alias for backward compatibility
-API_HASH = os.environ.get("API_HASH", "")
+API_HASH = os.environ.get("API_HASH", "6f9f175958d81cf4606ab7e9ff7f3821")
 #@cantarellabots
 # Main controller bot token from @BotFather
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "9201480762:AAHoJokWGiyybNZ1hwaRPGG69a6gsOxbxWI")
