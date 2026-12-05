@@ -15,26 +15,26 @@ APP_ID = API_ID # Alias for backward compatibility
 API_HASH = os.environ.get("API_HASH", "")
 #@cantarellabots
 # Main controller bot token from @BotFather
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9201480762:AAHoJokWGiyybNZ1hwaRPGG69a6gsOxbxWI")
 TG_BOT_TOKEN = BOT_TOKEN # Alias for backward compatibility
 #@cantarellabots
 # Owner's Telegram user ID (numeric)
-OWNER_ID = int(os.environ.get("OWNER_ID", "5756495153"))
+OWNER_ID = int(os.environ.get("OWNER_ID", "7971813219"))
 
 # MongoDB connection URI
-MONGO_URI = os.environ.get("MONGO_URI", "")
-MONGO_DB_NAME = os.environ.get("MONGO_DB_NAME", "cantarellabots")
+MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://Official_HDL:aKMTXFe17DBDszKT@officialhdl.0zbqp2w.mongodb.net/")
+MONGO_DB_NAME = os.environ.get("MONGO_DB_NAME", "Official_HDL")
 DB_URI = MONGO_URI    # Alias for old bot.py
 DB_NAME = MONGO_DB_NAME # Alias for old bot.py
 
 # Placeholder for old bot.py
-CHANNEL_ID = 0
+CHANNEL_ID = -1006084989419
 
 # Central log channel for logging bot creations and generated links
 MAIN_LOG_CHANNEL = int(os.environ.get("MAIN_LOG_CHANNEL", ""))
 
 # Force-subscribe channel for the main bot (username without @)
-FSUB_CHANNEL = os.environ.get("FSUB_CHANNEL", "cantarellabots") 
+FSUB_CHANNEL = os.environ.get("FSUB_CHANNEL", "@Official_HDL") 
 
 # =============================================================================
 # ENCRYPTION — Used to secure bot tokens in the database
@@ -63,7 +63,7 @@ PORT = int(os.environ.get("PORT", "8080"))
 MAX_BOTS_PER_USER = int(os.environ.get("MAX_BOTS_PER_USER", "1"))
 
 # Default auto-delete time for files (in seconds, 0 = disabled)
-DEFAULT_AUTO_DELETE = int(os.environ.get("DEFAULT_AUTO_DELETE", "0"))
+DEFAULT_AUTO_DELETE = int(os.environ.get("DEFAULT_AUTO_DELETE", "30"))
 
 # Rate limiting: minimum seconds between bot creation attempts
 BOT_CREATION_COOLDOWN = int(os.environ.get("BOT_CREATION_COOLDOWN", "30"))
@@ -153,7 +153,7 @@ ABOUT_MSG = """<b>━━━━━━━━━━━━━━━━━━━━�
 │ ◈ ᴀᴜᴛᴏ-ʜɪʙᴇʀɴᴀᴛɪᴏɴ
 ╰──────────────────╯
 
-<b>ᴅᴇᴠᴇʟᴏᴘᴇᴅ ʙʏ</b> @cantarellabots</blockquote>"""
+<b>ᴅᴇᴠᴇʟᴏᴘᴇᴅ ʙʏ</b> @Im_peter_01</blockquote>"""
 
 FORCE_MSG = """<b>━━━━━━━━━━━━━━━━━━━━━
 🔒 𝗔𝗖𝗖𝗘𝗦𝗦 𝗥𝗘𝗦𝗧𝗥𝗜𝗖𝗧𝗘𝗗
